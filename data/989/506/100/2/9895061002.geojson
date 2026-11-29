@@ -9,6 +9,19 @@
     "geom:bbox":"20.68195,43.04606,20.68195,43.04606",
     "geom:latitude":43.04606,
     "geom:longitude":20.68195,
+    "gn:admin1_code":"10097358",
+    "gn:admin2_code":"30",
+    "gn:asciiname":"Shanace",
+    "gn:country_code":"XK",
+    "gn:dem":1302,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12239295,
+    "gn:latitude":43.04606,
+    "gn:longitude":20.68195,
+    "gn:modification_date":"2021-06-14",
+    "gn:name":"Shanac\u00eb",
+    "gn:timezone":"Europe/Belgrade",
     "iso:country":"XK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108809563 (ZveCan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12239295: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12239295"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895061002,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795933260,
     "wof:name":"Shanac\u00eb",
     "wof:parent_id":1108809563,
     "wof:placetype":"locality",

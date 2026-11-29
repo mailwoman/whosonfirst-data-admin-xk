@@ -9,6 +9,19 @@
     "geom:bbox":"20.77766,43.06717,20.77766,43.06717",
     "geom:latitude":43.06717,
     "geom:longitude":20.77766,
+    "gn:admin1_code":"10097358",
+    "gn:admin2_code":"12",
+    "gn:asciiname":"Lagjia e Livadheve",
+    "gn:country_code":"XK",
+    "gn:dem":671,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12239529,
+    "gn:latitude":43.06717,
+    "gn:longitude":20.77766,
+    "gn:modification_date":"2021-06-14",
+    "gn:name":"Lagjia e Livadheve",
+    "gn:timezone":"Europe/Belgrade",
     "iso:country":"XK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108809569 (Leposaviq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12239529: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12239529"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895061035,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795933260,
     "wof:name":"Lagjia e Livadheve",
     "wof:parent_id":1108809569,
     "wof:placetype":"locality",

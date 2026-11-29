@@ -9,7 +9,20 @@
     "geom:bbox":"21.43361,42.40194,21.43361,42.40194",
     "geom:latitude":42.40194,
     "geom:longitude":21.43361,
+    "gn:admin1_code":"10097357",
+    "gn:admin2_code":"36",
+    "gn:asciiname":"Partesh",
+    "gn:country_code":"XK",
+    "gn:dem":493,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":787197,
+    "gn:latitude":42.40194,
+    "gn:longitude":21.43361,
+    "gn:modification_date":"2015-02-22",
+    "gn:name":"Partesh",
     "gn:population":1787,
+    "gn:timezone":"Europe/Belgrade",
     "iso:country":"XK",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108809517 (Partesh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 787197: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/787197"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895060986,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795933260,
     "wof:name":"Partesh",
     "wof:parent_id":1108809517,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"20.87966,43.12737,20.87966,43.12737",
     "geom:latitude":43.12737,
     "geom:longitude":20.87966,
+    "gn:admin1_code":"10097358",
+    "gn:admin2_code":"12",
+    "gn:asciiname":"Mishlak",
+    "gn:country_code":"XK",
+    "gn:dem":1056,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12210233,
+    "gn:latitude":43.12737,
+    "gn:longitude":20.87966,
+    "gn:modification_date":"2021-01-13",
+    "gn:name":"Mishlak",
+    "gn:timezone":"Europe/Belgrade",
     "iso:country":"XK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108809569 (Leposaviq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12210233: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12210233"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895060993,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795933260,
     "wof:name":"Mishlak",
     "wof:parent_id":1108809569,
     "wof:placetype":"locality",

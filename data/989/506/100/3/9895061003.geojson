@@ -9,6 +9,19 @@
     "geom:bbox":"20.68572,43.03428,20.68572,43.03428",
     "geom:latitude":43.03428,
     "geom:longitude":20.68572,
+    "gn:admin1_code":"10097358",
+    "gn:admin2_code":"30",
+    "gn:asciiname":"Kolibine",
+    "gn:country_code":"XK",
+    "gn:dem":1144,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12239299,
+    "gn:latitude":43.03428,
+    "gn:longitude":20.68572,
+    "gn:modification_date":"2021-06-14",
+    "gn:name":"Kolibin\u00eb",
+    "gn:timezone":"Europe/Belgrade",
     "iso:country":"XK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108809563 (ZveCan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12239299: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12239299"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895061003,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795933260,
     "wof:name":"Kolibin\u00eb",
     "wof:parent_id":1108809563,
     "wof:placetype":"locality",

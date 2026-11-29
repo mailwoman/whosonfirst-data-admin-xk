@@ -9,6 +9,19 @@
     "geom:bbox":"20.67578,43.15919,20.67578,43.15919",
     "geom:latitude":43.15919,
     "geom:longitude":20.67578,
+    "gn:admin1_code":"10097358",
+    "gn:admin2_code":"12",
+    "gn:asciiname":"Kalin i Eperm",
+    "gn:country_code":"XK",
+    "gn:dem":779,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12173730,
+    "gn:latitude":43.15919,
+    "gn:longitude":20.67578,
+    "gn:modification_date":"2020-07-13",
+    "gn:name":"Kalin i Ep\u00ebrm",
+    "gn:timezone":"Europe/Belgrade",
     "iso:country":"XK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108809569 (Leposaviq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12173730: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12173730"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895060991,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795933260,
     "wof:name":"Kalin i Ep\u00ebrm",
     "wof:parent_id":1108809569,
     "wof:placetype":"locality",

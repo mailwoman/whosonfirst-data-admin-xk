@@ -9,6 +9,19 @@
     "geom:bbox":"20.61728,43.00996,20.61728,43.00996",
     "geom:latitude":43.00996,
     "geom:longitude":20.61728,
+    "gn:admin1_code":"10097358",
+    "gn:admin2_code":"29",
+    "gn:asciiname":"Lagjia Zllatar",
+    "gn:country_code":"XK",
+    "gn:dem":1154,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12239313,
+    "gn:latitude":43.00996,
+    "gn:longitude":20.61728,
+    "gn:modification_date":"2021-06-14",
+    "gn:name":"Lagjia Zllatar",
+    "gn:timezone":"Europe/Belgrade",
     "iso:country":"XK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108809561 (Zubin Potok), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12239313: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12239313"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895061008,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795933260,
     "wof:name":"Lagjia Zllatar",
     "wof:parent_id":1108809561,
     "wof:placetype":"locality",

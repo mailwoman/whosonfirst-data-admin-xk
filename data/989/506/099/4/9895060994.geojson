@@ -9,6 +9,19 @@
     "geom:bbox":"20.86337,43.13937,20.86337,43.13937",
     "geom:latitude":43.13937,
     "geom:longitude":20.86337,
+    "gn:admin1_code":"10097358",
+    "gn:admin2_code":"12",
+    "gn:asciiname":"Shtyllat",
+    "gn:country_code":"XK",
+    "gn:dem":894,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12210234,
+    "gn:latitude":43.13937,
+    "gn:longitude":20.86337,
+    "gn:modification_date":"2021-01-13",
+    "gn:name":"Shtyllat",
+    "gn:timezone":"Europe/Belgrade",
     "iso:country":"XK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108809569 (Leposaviq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12210234: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12210234"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895060994,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795933260,
     "wof:name":"Shtyllat",
     "wof:parent_id":1108809569,
     "wof:placetype":"locality",
