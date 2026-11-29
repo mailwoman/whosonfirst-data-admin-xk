@@ -9,6 +9,19 @@
     "geom:bbox":"20.71463,43.2105,20.71463,43.2105",
     "geom:latitude":43.2105,
     "geom:longitude":20.71463,
+    "gn:admin1_code":"10097358",
+    "gn:admin2_code":"12",
+    "gn:asciiname":"Lagjja Janoshec",
+    "gn:country_code":"XK",
+    "gn:dem":608,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12173525,
+    "gn:latitude":43.2105,
+    "gn:longitude":20.71463,
+    "gn:modification_date":"2020-07-13",
+    "gn:name":"Lagjja Janoshec",
+    "gn:timezone":"Europe/Belgrade",
     "iso:country":"XK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108809569 (Leposaviq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12173525: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12173525"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895060990,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795933260,
     "wof:name":"Lagjja Janoshec",
     "wof:parent_id":1108809569,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"20.82525,43.05939,20.82525,43.05939",
     "geom:latitude":43.05939,
     "geom:longitude":20.82525,
+    "gn:admin1_code":"10097358",
+    "gn:admin2_code":"12",
+    "gn:asciiname":"Lugine",
+    "gn:country_code":"XK",
+    "gn:dem":561,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12239470,
+    "gn:latitude":43.05939,
+    "gn:longitude":20.82525,
+    "gn:modification_date":"2021-06-14",
+    "gn:name":"Lugin\u00eb",
+    "gn:timezone":"Europe/Belgrade",
     "iso:country":"XK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108809569 (Leposaviq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12239470: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12239470"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895061025,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795933260,
     "wof:name":"Lugin\u00eb",
     "wof:parent_id":1108809569,
     "wof:placetype":"locality",

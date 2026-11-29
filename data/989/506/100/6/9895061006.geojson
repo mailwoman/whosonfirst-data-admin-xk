@@ -9,6 +9,19 @@
     "geom:bbox":"20.62214,43.00045,20.62214,43.00045",
     "geom:latitude":43.00045,
     "geom:longitude":20.62214,
+    "gn:admin1_code":"10097358",
+    "gn:admin2_code":"29",
+    "gn:asciiname":"Krupane",
+    "gn:country_code":"XK",
+    "gn:dem":1101,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12239311,
+    "gn:latitude":43.00045,
+    "gn:longitude":20.62214,
+    "gn:modification_date":"2022-03-13",
+    "gn:name":"Krupan\u00eb",
+    "gn:timezone":"Europe/Belgrade",
     "iso:country":"XK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108809561 (Zubin Potok), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12239311: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12239311"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895061006,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795933260,
     "wof:name":"Krupan\u00eb",
     "wof:parent_id":1108809561,
     "wof:placetype":"locality",

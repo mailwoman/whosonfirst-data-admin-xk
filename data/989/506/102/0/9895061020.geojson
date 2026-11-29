@@ -9,6 +9,19 @@
     "geom:bbox":"20.53845,42.93915,20.53845,42.93915",
     "geom:latitude":42.93915,
     "geom:longitude":20.53845,
+    "gn:admin1_code":"10097358",
+    "gn:admin2_code":"29",
+    "gn:asciiname":"Shvikov",
+    "gn:country_code":"XK",
+    "gn:dem":941,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12239441,
+    "gn:latitude":42.93915,
+    "gn:longitude":20.53845,
+    "gn:modification_date":"2021-06-14",
+    "gn:name":"Shvikov",
+    "gn:timezone":"Europe/Belgrade",
     "iso:country":"XK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108809561 (Zubin Potok), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12239441: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12239441"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895061020,
-    "wof:lastmodified":1795735102,
+    "wof:lastmodified":1795933260,
     "wof:name":"Shvikov",
     "wof:parent_id":1108809561,
     "wof:placetype":"locality",
