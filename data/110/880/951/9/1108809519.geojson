@@ -14,6 +14,13 @@
     "lbl:longitude":21.337367,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 784372: \"Vitina\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/784372"
+        }
+    ],
     "meso:admin_1":"Gjilan",
     "meso:gadm_adm2":"Vitina",
     "meso:gadm_alt":"\u0412\u0438\u0442\u0438\u043d\u0430",
@@ -63,7 +70,9 @@
         1108808601
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":784372
+    },
     "wof:country":"XK",
     "wof:created":1486593610,
     "wof:geomhash":"b8a154ad08467fb98e39396f9422c89a",
@@ -76,7 +85,7 @@
         }
     ],
     "wof:id":1108809519,
-    "wof:lastmodified":1566652963,
+    "wof:lastmodified":1796066469,
     "wof:name":"Viti",
     "wof:parent_id":1108808601,
     "wof:placetype":"localadmin",

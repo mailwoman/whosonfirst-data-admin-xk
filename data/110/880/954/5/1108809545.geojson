@@ -14,6 +14,13 @@
     "lbl:longitude":20.880605,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 790701: \"Glogovac\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/790701"
+        }
+    ],
     "meso:admin_1":"Pristina",
     "meso:gadm_adm2":"Glogovac",
     "meso:gadm_alt":"\u0413\u043b\u043e\u0433\u043e\u0432\u0430\u0446",
@@ -37,7 +44,9 @@
         1108808603
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":790701
+    },
     "wof:country":"XK",
     "wof:created":1486593617,
     "wof:geomhash":"42b63f183264d62a9e9ec3a867ce58e1",
@@ -50,7 +59,7 @@
         }
     ],
     "wof:id":1108809545,
-    "wof:lastmodified":1566652957,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gllogovc",
     "wof:parent_id":1108808603,
     "wof:placetype":"localadmin",
